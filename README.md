@@ -102,4 +102,37 @@ Performance:
 
 ## How to Run
 
-Clone the repository:
+Follow these steps to run the project locally:
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/lakshya0319/Portfolio-Optimizer.git
+2. Navigate to the project directory
+cd Portfolio-Optimizer
+3. Install the required dependencies
+
+Install all the required Python libraries using:
+
+pip install -r requirements.txt
+4. Open the Jupyter Notebook
+
+Launch the notebook using:
+
+jupyter notebook Portfolio_Optimizer.ipynb
+
+Alternatively, you can open the notebook using Google Colab.
+
+5. Run the Notebook
+
+Execute all the cells in order. The notebook will:
+
+Download historical stock price data using Yahoo Finance API
+Calculate daily stock returns
+Compute annual expected returns
+Calculate the covariance matrix
+Generate 10,000 random portfolios with different asset allocations
+Calculate portfolio return, risk, and Sharpe Ratio for each portfolio
+Identify the portfolio with the maximum Sharpe Ratio
+Display the optimal portfolio allocation
+Visualize the Efficient Frontier
